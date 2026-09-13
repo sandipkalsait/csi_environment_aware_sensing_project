@@ -1,0 +1,17 @@
+{
+  "total_test_windows": 624,
+  "unrestricted_baseline_accuracy": 0.32211538461538464,
+  "confidence_filtering": {
+    "coverage": 0.3782051282051282,
+    "accuracy": 0.4279661016949153
+  },
+  "quality_confidence_filtering": {
+    "coverage": 0.3782051282051282,
+    "accuracy": 0.4279661016949153
+  },
+  "reliability_system": {
+    "coverage": 0.25,
+    "selective_accuracy": 0.44871794871794873,
+    "accepted_error_rate": 0.5512820512820513
+  }
+}

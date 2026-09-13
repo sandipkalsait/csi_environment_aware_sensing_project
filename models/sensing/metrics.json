@@ -1,0 +1,67 @@
+{
+  "val_accuracy": 1.0,
+  "val_f1_macro": 1.0,
+  "test_accuracy": 1.0,
+  "test_f1_macro": 1.0,
+  "classes": [
+    "Fall",
+    "Gesture",
+    "Lying",
+    "Sitting",
+    "Standing",
+    "Walking"
+  ],
+  "confusion_matrix": [
+    [
+      54,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      54,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      72,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      90,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      126,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      72
+    ]
+  ],
+  "n_train": 2340,
+  "n_val": 468,
+  "n_test": 468
+}

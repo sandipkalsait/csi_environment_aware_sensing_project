@@ -1,0 +1,12 @@
+{
+  "val_mae": 0.0014283000000005982,
+  "val_rmse": 0.01218216303316723,
+  "val_r2": 0.997400144701038,
+  "test_mae": 0.002728383333333914,
+  "test_rmse": 0.019699952106540755,
+  "test_r2": 0.9932012244652698,
+  "n_train_samples": 3000,
+  "n_val_samples": 600,
+  "n_test_samples": 600,
+  "note": "Quality labels are generated from controlled degradation of real CSI."
+}
