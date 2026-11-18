@@ -12,6 +12,7 @@ Generates evaluation_report.json and prints comparative performance table.
 
 import sys
 from pathlib import Path
+from typing import Any, Dict
 
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:

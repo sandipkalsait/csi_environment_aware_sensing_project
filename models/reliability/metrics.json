@@ -1,11 +1,11 @@
 {
   "optimal_threshold": 0.8499999999999999,
   "unrestricted_accuracy": 0.4967948717948718,
-  "selective_accuracy": 0.9408866995073891,
-  "selective_error_rate": 0.059113300492610876,
-  "coverage": 0.32532051282051283,
-  "rejection_rate": 0.6746794871794872,
+  "selective_accuracy": 0.9504950495049505,
+  "selective_error_rate": 0.04950495049504955,
+  "coverage": 0.32371794871794873,
+  "rejection_rate": 0.6762820512820513,
   "n_test": 624,
-  "n_accepted": 203,
-  "n_rejected": 421
+  "n_accepted": 202,
+  "n_rejected": 422
 }
