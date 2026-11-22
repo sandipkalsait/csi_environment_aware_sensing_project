@@ -1,2 +1,11 @@
 # Local CSI datasets and uploaded data
 scratch/_uploaded_csi.csv
+
+# Python environments and generated files
+.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Local application logs
+*.log
